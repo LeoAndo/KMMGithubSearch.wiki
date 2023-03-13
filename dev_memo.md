@@ -1,0 +1,2 @@
+kmmではdagger hiltは使用できない。
+koinなどを使う方向で進める
