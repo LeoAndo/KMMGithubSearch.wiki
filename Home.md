@@ -6,5 +6,7 @@
 # architecture
 
 - MVVM
-- domain / dataレイヤーは https://github.com/LeoAndo/KMMGithubSearch/tree/develop/shared で共通処理化しています。
-- uiレイヤーは各モジュールにて作成します。(androidApp / iosApp)
+- domain / dataレイヤーは https://github.com/LeoAndo/KMMGithubSearch/tree/develop/shared で共通処理化
+- uiレイヤーは各モジュールにて作成(androidApp / iosApp)
+- paginationの実装は Android / iOS SDKに依存するようなライブラリは使わない方針 (ex: AndroidのPaging3)
+- [DI](https://github.com/LeoAndo/KMMGithubSearch/blob/develop/shared/src/commonMain/kotlin/com/leoleo/kmmgithubsearch/di/Container.kt)
