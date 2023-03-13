@@ -5,4 +5,6 @@
 
 # architecture
 
-xxx
+- MVVM
+- domain / dataレイヤーは https://github.com/LeoAndo/KMMGithubSearch/tree/develop/shared で共通処理化しています。
+- uiレイヤーは各モジュールにて作成します。(androidApp / iosApp)
